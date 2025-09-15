@@ -4,19 +4,19 @@ Welcome to the sdrangel-rxtx-sync wiki!
 
 Run continuously
 
-python3 rxtxsync.py --verbose
+_python3 rxtxsync.py --verbose_
 
 Apply a fixed frequency offset
 
-python3 rxtxsync.py --offset 500 --verbose
+_python3 rxtxsync.py --offset 500 --verbose_
 
 Run once and exit
 
-python3 rxtxsync.py --once --verbose
+_python3 rxtxsync.py --once --verbose_
 
 Show all available options
 
-python3 rxtxsync.py --help
+_python3 rxtxsync.py --help_
 
 ## Command-line Options
 
@@ -59,7 +59,7 @@ SYNC_DELAY = 0.3      # seconds between iterations
 
 * Run the script:
 
-python3 rxtxsync.py --offset -1500 --verbose
+_python3 rxtxsync.py --offset -1500 --verbose_
 
 **Result:**
 
