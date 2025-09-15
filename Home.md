@@ -44,21 +44,21 @@ SYNC_DELAY = 0.3      # seconds between iterations
 
 ## Example
 
-Start SDRangel with one Rx and one Tx device.
+* Start SDRangel with one Rx and one Tx device.
 
-Add SSB Demodulator on R0:0.
+* Add SSB Demodulator on R0:0.
 
-Add SSB Modulator on T1:0.
+* Add SSB Modulator on T1:0.
 
-Run the script:
+* Run the script:
 
 python3 rxtxsync.py --offset -1500 --verbose
 
 **Result:**
 
-The Rx frequency shift (inputFrequencyOffset) is mirrored to Tx.
+* The Rx frequency shift (inputFrequencyOffset) is mirrored to Tx.
 
-Tx center frequency is kept aligned with Rx center frequency.
+* Tx center frequency is kept aligned with Rx center frequency.
 
-A constant offset of -1500 Hz is applied.
+* A constant offset of -1500 Hz is applied.
 
