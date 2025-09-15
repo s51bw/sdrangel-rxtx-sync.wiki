@@ -35,12 +35,12 @@ python3 rxtxsync.py --help
 ## Configuration
 
 Default device/channel mapping in rxtxsync.py:
-R0_DEVICE_SET = 0     # Rx device set
-R0_CHANNEL = 0        # Rx channel (SSB demodulator)
-R1_DEVICE_SET = 1     # Device to align center frequency to R0
-T1_DEVICE_SET = 1     # Tx device set (SSB modulator)
-T1_CHANNEL = 0        # Tx channel (SSB modulator)
-SYNC_DELAY = 0.3      # seconds between iterations
+`R0_DEVICE_SET = 0     # Rx device set`
+`R0_CHANNEL = 0        # Rx channel (SSB demodulator)`
+`R1_DEVICE_SET = 1     # Device to align center frequency to R0`
+`T1_DEVICE_SET = 1     # Tx device set (SSB modulator)`
+`T1_CHANNEL = 0        # Tx channel (SSB modulator)`
+`SYNC_DELAY = 0.3      # seconds between iterations`
 
 ## Example
 
