@@ -35,6 +35,7 @@ python3 rxtxsync.py --help
 ## Configuration
 
 Default device/channel mapping in rxtxsync.py:
+
 R0_DEVICE_SET = 0     # Rx device set
 
 R0_CHANNEL = 0        # Rx channel (SSB demodulator)
